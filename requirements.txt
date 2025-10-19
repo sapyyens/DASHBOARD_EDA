@@ -1,1 +1,9 @@
 streamlit
+pandas
+numpy
+plotly.express
+matplotlib.pyplot
+seaborn
+scipy.stats
+skew
+chi2_contingency
